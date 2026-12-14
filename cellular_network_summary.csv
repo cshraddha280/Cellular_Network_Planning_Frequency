@@ -1,0 +1,13 @@
+Parameter,Value
+Study Area Radius,5 km
+Cell Radius,1 km
+Operating Frequency,900 MHz
+Frequency Reuse Cluster,N = 4
+Frequency Reuse Ratio,1/4
+Co-channel Reuse Distance,3.46 km
+Urban Path Loss,123.97 dB
+Suburban Path Loss,114.03 dB
+Open Area Path Loss,95.46 dB
+Urban Received Signal,-65.97 dBm
+Suburban Received Signal,-56.03 dBm
+Open Area Received Signal,-37.46 dBm

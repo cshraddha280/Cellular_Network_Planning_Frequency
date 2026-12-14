@@ -1,0 +1,4 @@
+Environment,Path Loss (dB),Received Signal (dBm),Call Maintainability
+Urban,123.96970528070794,-65.96970528070794,Maintained
+Suburban,114.02709803246549,-56.02709803246549,Maintained
+Open Area,95.46328719284622,-37.463287192846224,Maintained
